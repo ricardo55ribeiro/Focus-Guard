@@ -4,7 +4,7 @@
 # qwen2.5:3b - Qwen Research License (restrictions on commercial use).
 # https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE
 # qwen2.5:7b - Apache-2.0: https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/main/LICENSE
-annotated-types==0.8.0
+annotated-types==0.9.0
 anyio==4.16.0
 certifi==2026.11.20
 h11==0.16.0
